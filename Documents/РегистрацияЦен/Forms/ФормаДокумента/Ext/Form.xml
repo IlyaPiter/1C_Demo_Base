@@ -1,0 +1,143 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.15">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<InputField name="Номер" id="1">
+			<DataPath>Объект.Number</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Дата" id="4">
+			<DataPath>Объект.Date</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="Организация" id="7">
+			<DataPath>Объект.Организация</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<Table name="ТабНоменклатура" id="10">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.ТабНоменклатура</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ТабНоменклатураКонтекстноеМеню" id="11"/>
+			<AutoCommandBar name="ТабНоменклатураКоманднаяПанель" id="12">
+				<ChildItems>
+					<Button name="ТабНоменклатураОчиститьТЧ" id="35">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ОчиститьТЧ</CommandName>
+						<ExtendedTooltip name="ТабНоменклатураОчиститьТЧРасширеннаяПодсказка" id="36"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ТабНоменклатураРасширеннаяПодсказка" id="13"/>
+			<SearchStringAddition name="ТабНоменклатураСтрокаПоиска" id="14">
+				<AdditionSource>
+					<Item>ТабНоменклатура</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТабНоменклатураСтрокаПоискаКонтекстноеМеню" id="15"/>
+				<ExtendedTooltip name="ТабНоменклатураСтрокаПоискаРасширеннаяПодсказка" id="16"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТабНоменклатураСостояниеПросмотра" id="17">
+				<AdditionSource>
+					<Item>ТабНоменклатура</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТабНоменклатураСостояниеПросмотраКонтекстноеМеню" id="18"/>
+				<ExtendedTooltip name="ТабНоменклатураСостояниеПросмотраРасширеннаяПодсказка" id="19"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТабНоменклатураУправлениеПоиском" id="20">
+				<AdditionSource>
+					<Item>ТабНоменклатура</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТабНоменклатураУправлениеПоискомКонтекстноеМеню" id="21"/>
+				<ExtendedTooltip name="ТабНоменклатураУправлениеПоискомРасширеннаяПодсказка" id="22"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ТабНоменклатураНомерСтроки" id="23">
+					<DataPath>Объект.ТабНоменклатура.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТабНоменклатураНомерСтрокиКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="ТабНоменклатураНомерСтрокиРасширеннаяПодсказка" id="25"/>
+				</LabelField>
+				<InputField name="ТабНоменклатураНоменклатура" id="26">
+					<DataPath>Объект.ТабНоменклатура.Номенклатура</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТабНоменклатураНоменклатураКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ТабНоменклатураНоменклатураРасширеннаяПодсказка" id="28"/>
+					<Events>
+						<Event name="OnChange">ТабНоменклатураНоменклатураПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ТабНоменклатураЕдИзм" id="29">
+					<DataPath>Объект.ТабНоменклатура.ЕдИзм</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТабНоменклатураЕдИзмКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="ТабНоменклатураЕдИзмРасширеннаяПодсказка" id="31"/>
+				</InputField>
+				<InputField name="ТабНоменклатураЦена" id="32">
+					<DataPath>Объект.ТабНоменклатура.Цена</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТабНоменклатураЦенаКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="ТабНоменклатураЦенаРасширеннаяПодсказка" id="34"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<InputField name="Комментарий" id="37">
+			<DataPath>Объект.Комментарий</DataPath>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="38"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="39"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.РегистрацияЦен</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ОчиститьТЧ" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОчиститьТЧ</Action>
+		</Command>
+	</Commands>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>InformationRegister.ЦеныНоменклатуры.StandardCommand.OpenByRecorder</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+			</Item>
+		</NavigationPanel>
+	</CommandInterface>
+</Form>

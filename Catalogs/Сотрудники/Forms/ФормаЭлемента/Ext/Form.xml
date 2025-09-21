@@ -1,0 +1,294 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.15">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="Группа1" id="87">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="88"/>
+			<ChildItems>
+				<InputField name="Наименование" id="8">
+					<DataPath>Объект.Description</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="9"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="10"/>
+				</InputField>
+				<InputField name="Код" id="5">
+					<DataPath>Объект.Code</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КодКонтекстноеМеню" id="6"/>
+					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="7"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Шапка" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шапка</v8:content>
+				</v8:item>
+			</Title>
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ШапкаРасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<UsualGroup name="ЛеваяКолонка" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Левая колонка</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ЛеваяКолонкаРасширеннаяПодсказка" id="4"/>
+					<ChildItems>
+						<InputField name="Должность" id="19">
+							<DataPath>Объект.Должность</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДолжностьКонтекстноеМеню" id="20"/>
+							<ExtendedTooltip name="ДолжностьРасширеннаяПодсказка" id="21"/>
+						</InputField>
+						<InputField name="ИНН" id="11">
+							<DataPath>Объект.ИНН</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ИННКонтекстноеМеню" id="12"/>
+							<ExtendedTooltip name="ИННРасширеннаяПодсказка" id="13"/>
+						</InputField>
+						<RadioButtonField name="Пол" id="25">
+							<DataPath>Объект.Пол</DataPath>
+							<TitleLocation>Left</TitleLocation>
+							<EditMode>EnterOnInput</EditMode>
+							<RadioButtonType>Auto</RadioButtonType>
+							<ColumnsCount>2</ColumnsCount>
+							<ChoiceList>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation/>
+										<Value xsi:type="xr:DesignTimeRef">Enum.Пол.EnumValue.Мужской</Value>
+									</xr:Value>
+								</xr:Item>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation/>
+										<Value xsi:type="xr:DesignTimeRef">Enum.Пол.EnumValue.Женский</Value>
+									</xr:Value>
+								</xr:Item>
+							</ChoiceList>
+							<ContextMenu name="ПолКонтекстноеМеню" id="26"/>
+							<ExtendedTooltip name="ПолРасширеннаяПодсказка" id="27"/>
+						</RadioButtonField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ПраваяКолонка" id="17">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Правая колонка</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ПраваяКолонкаРасширеннаяПодсказка" id="18"/>
+					<ChildItems>
+						<InputField name="ДатаРождения" id="22">
+							<DataPath>Объект.ДатаРождения</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДатаРожденияКонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="ДатаРожденияРасширеннаяПодсказка" id="24"/>
+						</InputField>
+						<InputField name="Телефон" id="14">
+							<DataPath>Объект.Телефон</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ТелефонКонтекстноеМеню" id="15"/>
+							<ExtendedTooltip name="ТелефонРасширеннаяПодсказка" id="16"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="Страницы" id="28">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="29"/>
+			<ChildItems>
+				<Page name="ГруппаТрудовойСтаж" id="30">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Трудовой стаж</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаТрудовойСтажРасширеннаяПодсказка" id="31"/>
+					<ChildItems>
+						<Table name="ТрудовойСтаж" id="32">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.ТрудовойСтаж</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ТрудовойСтажКонтекстноеМеню" id="33"/>
+							<AutoCommandBar name="ТрудовойСтажКоманднаяПанель" id="34"/>
+							<ExtendedTooltip name="ТрудовойСтажРасширеннаяПодсказка" id="35"/>
+							<SearchStringAddition name="ТрудовойСтажСтрокаПоиска" id="36">
+								<AdditionSource>
+									<Item>ТрудовойСтаж</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТрудовойСтажСтрокаПоискаКонтекстноеМеню" id="37"/>
+								<ExtendedTooltip name="ТрудовойСтажСтрокаПоискаРасширеннаяПодсказка" id="38"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ТрудовойСтажСостояниеПросмотра" id="39">
+								<AdditionSource>
+									<Item>ТрудовойСтаж</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТрудовойСтажСостояниеПросмотраКонтекстноеМеню" id="40"/>
+								<ExtendedTooltip name="ТрудовойСтажСостояниеПросмотраРасширеннаяПодсказка" id="41"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ТрудовойСтажУправлениеПоиском" id="42">
+								<AdditionSource>
+									<Item>ТрудовойСтаж</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ТрудовойСтажУправлениеПоискомКонтекстноеМеню" id="43"/>
+								<ExtendedTooltip name="ТрудовойСтажУправлениеПоискомРасширеннаяПодсказка" id="44"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ТрудовойСтажНомерСтроки" id="45">
+									<DataPath>Объект.ТрудовойСтаж.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТрудовойСтажНомерСтрокиКонтекстноеМеню" id="46"/>
+									<ExtendedTooltip name="ТрудовойСтажНомерСтрокиРасширеннаяПодсказка" id="47"/>
+								</LabelField>
+								<InputField name="ТрудовойСтажОрганизация" id="48">
+									<DataPath>Объект.ТрудовойСтаж.Организация</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<AutoMaxHeight>false</AutoMaxHeight>
+									<ContextMenu name="ТрудовойСтажОрганизацияКонтекстноеМеню" id="49"/>
+									<ExtendedTooltip name="ТрудовойСтажОрганизацияРасширеннаяПодсказка" id="50"/>
+								</InputField>
+								<InputField name="ТрудовойСтажДолжность" id="51">
+									<DataPath>Объект.ТрудовойСтаж.Должность</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<AutoMaxHeight>false</AutoMaxHeight>
+									<ContextMenu name="ТрудовойСтажДолжностьКонтекстноеМеню" id="52"/>
+									<ExtendedTooltip name="ТрудовойСтажДолжностьРасширеннаяПодсказка" id="53"/>
+								</InputField>
+								<InputField name="ТрудовойСтажДатаНачала" id="54">
+									<DataPath>Объект.ТрудовойСтаж.ДатаНачала</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТрудовойСтажДатаНачалаКонтекстноеМеню" id="55"/>
+									<ExtendedTooltip name="ТрудовойСтажДатаНачалаРасширеннаяПодсказка" id="56"/>
+								</InputField>
+								<InputField name="ТрудовойСтажДатаОкончания" id="57">
+									<DataPath>Объект.ТрудовойСтаж.ДатаОкончания</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТрудовойСтажДатаОкончанияКонтекстноеМеню" id="58"/>
+									<ExtendedTooltip name="ТрудовойСтажДатаОкончанияРасширеннаяПодсказка" id="59"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаДети" id="60">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дети</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаДетиРасширеннаяПодсказка" id="61"/>
+					<ChildItems>
+						<Table name="Дети" id="62">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.Дети</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ДетиКонтекстноеМеню" id="63"/>
+							<AutoCommandBar name="ДетиКоманднаяПанель" id="64"/>
+							<ExtendedTooltip name="ДетиРасширеннаяПодсказка" id="65"/>
+							<SearchStringAddition name="ДетиСтрокаПоиска" id="66">
+								<AdditionSource>
+									<Item>Дети</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДетиСтрокаПоискаКонтекстноеМеню" id="67"/>
+								<ExtendedTooltip name="ДетиСтрокаПоискаРасширеннаяПодсказка" id="68"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ДетиСостояниеПросмотра" id="69">
+								<AdditionSource>
+									<Item>Дети</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДетиСостояниеПросмотраКонтекстноеМеню" id="70"/>
+								<ExtendedTooltip name="ДетиСостояниеПросмотраРасширеннаяПодсказка" id="71"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ДетиУправлениеПоиском" id="72">
+								<AdditionSource>
+									<Item>Дети</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ДетиУправлениеПоискомКонтекстноеМеню" id="73"/>
+								<ExtendedTooltip name="ДетиУправлениеПоискомРасширеннаяПодсказка" id="74"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ДетиНомерСтроки" id="75">
+									<DataPath>Объект.Дети.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДетиНомерСтрокиКонтекстноеМеню" id="76"/>
+									<ExtendedTooltip name="ДетиНомерСтрокиРасширеннаяПодсказка" id="77"/>
+								</LabelField>
+								<InputField name="ДетиФИО" id="78">
+									<DataPath>Объект.Дети.ФИО</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДетиФИОКонтекстноеМеню" id="79"/>
+									<ExtendedTooltip name="ДетиФИОРасширеннаяПодсказка" id="80"/>
+								</InputField>
+								<InputField name="ДетиПол" id="81">
+									<DataPath>Объект.Дети.Пол</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДетиПолКонтекстноеМеню" id="82"/>
+									<ExtendedTooltip name="ДетиПолРасширеннаяПодсказка" id="83"/>
+								</InputField>
+								<InputField name="ДетиДатаРождения" id="84">
+									<DataPath>Объект.Дети.ДатаРождения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДетиДатаРожденияКонтекстноеМеню" id="85"/>
+									<ExtendedTooltip name="ДетиДатаРожденияРасширеннаяПодсказка" id="86"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.Сотрудники</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

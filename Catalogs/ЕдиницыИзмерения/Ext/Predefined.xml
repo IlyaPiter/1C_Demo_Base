@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.15">
+	<Item id="0f6bdf22-1373-4058-a08d-d6d09d70998d">
+		<Name>Км</Name>
+		<Code>000000003</Code>
+		<Description>Км</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="5a8eff5d-b6e1-4d9f-a1f2-4781ce9f96d8">
+		<Name>Литр</Name>
+		<Code>000000004</Code>
+		<Description>Литр</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="a70e6f42-fdd1-4312-a85e-c10e3952e485">
+		<Name>Час</Name>
+		<Code>000000002</Code>
+		<Description>Час</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="4e3c113a-6751-4705-9332-2e4ac309ac54">
+		<Name>Шт</Name>
+		<Code>000000001</Code>
+		<Description>Шт</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>
